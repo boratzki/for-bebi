@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Ionna</title>
+    <link rel="stylesheet" href="etona.css">
+</head>
+<body>
+    <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+            <span class="envelope-text">💌 Click to open</span>
+        </div>
+    </div>
+    <div class="popup" id="popup">
+        <div class="love-note">
+            <h2>For my Ionna</h2>
+            <p>
+                I'm really sorry about the things I did that led to our misunderstanding and tampuhan.<br><br>
+                Miss na miss kita, Ion. Kaso nga lang, yung mga bagay na dati nating nagagawa, baka minsan na lang natin magawa yon lalo na yung on mic kapag nag uusap sa call.<br><br>
+                Mag uusap pa rin naman tayo sa mic, kaso nga lang madalang na. Most of the time, sa chat na lang, or ikaw na lang yung nakamic, bebi ko.<br><br>
+                Ginawa ko ito para mabawasan ko yung bigat na nararamdaman mo dahil sa akin.<br><br>
+                Eyown, mahal na mahal kita at kahit anong mangyari, hindi kita iiwanan.<br>
+                Etong pinagdadaanan natin ngayon ay pansamantala lang, at malalagpasan din natin yan.<br>
+                Walang permanenteng problema, okay bebi ko?<br><br>
+                Lagi mong tatandaan na mahal na mahal kita at ikaw lang ang gusto kong makasama habang buhay.<br>
+                Pasensiya na sa mga selfish actions ko, lalo na sa pag isolate ko mula sayo kapag may problema ako.<br>
+                Kahit anong mangyari, hinding hindi kita iiwanan.<br><br>
+                Kung madami man akong challenges na pagdadaanan, panigurado hindi ako susuko dahil nandiyan kayo ni mama, ni ate, mga kaibigan, at higit sa lahat, lagi kang nandiyan para sa akin, bebi ko.<br>
+                Wag ka na magalit sa akin. Kung nababawasan man ang atensiyon na naibibigay ko ngayon, ngayon lang yon kasi madami akong problema, okay?<br>
+                In the future, hindi na ako nag iisolate mag isa, kasi kasama na kita palagi.<br><br>
+                Love na love na love kita, Ion. Mwaaaaa.
+            </p>
+            <button class="close-btn" id="closeBtn">Close</button>
+        </div>
+    </div>
+    <script>
+        const envelope = document.getElementById('envelope');
+        const popup = document.getElementById('popup');
+        const closeBtn = document.getElementById('closeBtn');
+
+        envelope.addEventListener('click', function() {
+            alert("Zoom out mo bebi");
+            popup.style.display = 'flex';
+        });
+
+        closeBtn.addEventListener('click', function() {
+            popup.style.display = 'none';
+        });
+    </script>
+</body>
+</html>

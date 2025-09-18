@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sige.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="firstBox">
+        <p>Hello</p>
+        <form action="hello.html" method="get" style="display:inline;">
+            <input type="submit" class="btn cute" value="Hello">
+        </form>
+        <form onsubmit="return false;" style="display:inline;">
+            <input type="submit" class="btn galit" value="WALA AKONG PAKE SAYO">
+        </form>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const galitBtn = document.querySelector('.galit');
+        let moveCount = 0;
+
+        galitBtn.addEventListener('mouseenter', function() {
+            const btnRect = galitBtn.getBoundingClientRect();
+            const maxLeft = window.innerWidth - btnRect.width;
+            const maxTop = window.innerHeight - btnRect.height;
+            const left = Math.random() * maxLeft;
+            const top = Math.random() * maxTop;
+
+            galitBtn.style.left = left + 'px';
+            galitBtn.style.top = top + 'px';
+
+            moveCount++;
+
+            if (moveCount <= 3) {
+                alert("wag ka na galit");
+            } else if (moveCount <= 6) {
+                alert("oh sige, mag hello ka na lang");
+            } else if (moveCount <= 9) {
+                alert("luh mag hello ka na kasi");
+            } else {
+                alert("o sige bahala ka mapagod diyan");
+            }
+        });
+    });
+    </script>
+</body>
+</html>

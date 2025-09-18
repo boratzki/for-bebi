@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #ffe0ec 0%, #c2e9fb 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.secondBox {
+    background: #fff0f6;
+    border: 2px solid #ffb6c1;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 48px 32px;
+    text-align: center;
+}
+
+.secondBox p {
+    font-size: 24px;
+    color: #d72660;
+    margin-bottom: 24px;
+}
+
+.btn.hehe {
+    position: fixed;
+    left: 50%;
+    top: 57%;
+    transform: translate(-50%, -50%);
+    width: 120px;
+    height: 40px;
+    font-size: 18px;
+    color: #fff;
+    background: #d72660;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(215,38,96,0.15);
+    transition: background 0.2s;
+}
+
+.btn.hehe:hover {
+    background: #ffb6c1;
+    color: #d72660;
+}
+

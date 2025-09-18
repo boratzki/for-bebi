@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hello.css">
+</head>
+<body>
+    <div class="secondBox">
+        <p>Nagtatampo ka pa rin ba?</p>
+        <form action="etona.html" method="get" style="display:inline;">
+            <input type="submit" class="btn hehe" value="oo">
+        </form>
+    </div>
+</body>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const tampoBtn = document.querySelector('.hehe');
+    let moveCount = 0;
+
+    tampoBtn.addEventListener('mouseenter', function() {
+        if (moveCount < 3) {
+            const btnRect = tampoBtn.getBoundingClientRect();
+            const maxLeft = window.innerWidth - btnRect.width;
+            const maxTop = window.innerHeight - btnRect.height;
+
+            const left = Math.random() * maxLeft;
+            const top = Math.random() * maxTop;
+
+            tampoBtn.style.position = 'fixed';
+            tampoBtn.style.left = left + 'px';
+            tampoBtn.style.top = top + 'px';
+
+            moveCount++;
+        } else if (moveCount === 3) {
+            alert("sorry, imissyou");
+            moveCount++; 
+        }
+    });
+});
+</script>
+</html>

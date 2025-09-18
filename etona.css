@@ -1,0 +1,123 @@
+body {
+    background: linear-gradient(135deg, #ffe0ec 0%, #c2e9fb 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+}
+
+.envelope {
+    width: 220px;
+    height: 140px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(215,38,96,0.10);
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 70px;
+    background: #fff0f6;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    border: 2px solid #ffb6c1;
+    border-bottom: none;
+    z-index: 2;
+}
+
+.envelope-body {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 220px;
+    height: 90px;
+    background: #fff0f6;
+    border: 2px solid #ffb6c1;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.envelope-text {
+    font-size: 1.3em;
+    color: #d72660;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(215,38,96,0.10);
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(255, 176, 209, 0.25);
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.love-note {
+    background: #fff0f6;
+    border: 2px solid #ffb6c1;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(215,38,96,0.10);
+    padding: 40px 32px;
+    max-width: 600px;
+    text-align: left;
+    animation: popIn 0.4s;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.love-note h2 {
+    color: #d72660;
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.love-note p {
+    color: #333;
+    font-size: 1.15em;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.close-btn {
+    display: block;
+    margin: 32px auto 0 auto;
+    padding: 10px 32px;
+    background: #d72660;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1em;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(215,38,96,0.10);
+    transition: background 0.2s;
+}
+
+.close-btn:hover {
+    background: #ffb6c1;
+    color: #d72660;
+}
